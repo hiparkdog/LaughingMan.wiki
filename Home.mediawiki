@@ -9,4 +9,4 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 만약 미래에 기계화, 전자화가 더 진행되면 굳이 손으로 입력할 필요가 없이 사람의 뇌와 컴퓨터간의 정보가 동기화 되는 사회가 오지 않을까? 그렇게 되면 모든 사람이 하나의 백과사전이 될 것이다. 
  
 
-이 위키는 [Mediawiki 문법](https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%9C%84%ED%82%A4_%EB%AC%B8%EB%B2%95)으로 작성합니다.
+이 위키는 [https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%9C%84%ED%82%A4_%EB%AC%B8%EB%B2%95/ Mediawiki 문법]으로 작성합니다.
