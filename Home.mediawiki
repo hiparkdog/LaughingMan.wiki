@@ -8,7 +8,7 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 
 =Designers=
 
-* Droog ''<samll>NLD</small>''
+* Droog ''<small>NLD</small>''
 * LVWP <small>''NLD''</small>
 * Enzo Mari <small>''ITA''</small>
 ** Opensource Chair design
