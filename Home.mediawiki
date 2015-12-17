@@ -9,7 +9,7 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 =Designers=
 
 Abroad
-* Droog {{smaller|(NLD)}}
+* [http://www.droog.com/ droog]
 * LVWP <small>''NLD''</small>
 * Enzo Mari <small>''ITA''</small>
 ** Opensource Chair design
@@ -25,7 +25,6 @@ Abroad
 * [[Pentagram]]  
 * [[Spin]]  
 * [[4Creative]]  
-* [[엔조 마리]]
 
 Domestic
 * [[한주원]]
