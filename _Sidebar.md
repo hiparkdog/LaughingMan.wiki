@@ -1,17 +1,17 @@
 
-[Designers](./Designers)
-* Abroad
-* Domestic
+[Designers](./Designers)  
+    Abroad  
+    Domestic  
 
-[Exhibtions](./Exhibitions)  
-* Abroad
-* Domestic
+[Exhibtions](./Exhibitions)   
+    > Abroad  
+    > Domestic  
 
-[Experiences](./Experiences)
+[Experiences](./Experiences)  
 
-[Studios](./Studios)
-* Abroad
-* Domestic
+[Studios](./Studios)  
+    Abroad    
+    Domestic
 
 [Works](./Works)
 2015
