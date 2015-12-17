@@ -5,8 +5,7 @@
 ##Abroad
 [Droog](http://www.droog.com/)  
 [LVWP](http://www.lvwp.nl/)  
-[EnzoMari](https://en.wikipedia.org/wiki/Enzo_Mari)  
-* OpensourceChairdesign
+[EnzoMari](https://en.wikipedia.org/wiki/Enzo_Mari)  -OpensourceChairdesign
 [A practice for everyday life](http://www.apracticeforeverydaylife.com)  
 [Bibliotheque](http://www.bibliothequedesign.com/)  
 [Build](http://wearebuild.com/)  
