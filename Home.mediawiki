@@ -22,7 +22,7 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 
 =Designers=
 
-'''Abroad'''
+==Abroad==
 * [http://www.droog.com/ Droog]
 * [http://www.lvwp.nl/ LVWP]
 * [https://en.wikipedia.org/wiki/Enzo_Mari Enzo Mari]
@@ -38,7 +38,7 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 * [http://spin.co.uk/ Spin]  
 * [http://www.4creative.co.uk/ 4Creative]  
 
-'''Domestic'''
+==Domestic==
 * [http://www.hjwsg.com/ 한주원]
 * [http://earstone.com/indexhibit/ 석재원]
 * [http://www.sulki-min.com/ 최성민] [http://twitter.com/minch71 link2] [http://minister.egloos.com/ link3]
@@ -65,7 +65,7 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 
 =Studios=
 
-'''Abroad'''
+==Abroad==
 * [http://www.hyphenpress.co.uk/ HYPHENPRESS]
 * [http://www.burodestruct.net/ Buro de Struct]
 * [http://www.norm.to/ NORM STUDIO]
@@ -94,7 +94,7 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 * [http://colorlost.com/ COLORLOST]
 * [http://www.koeweidenpostma.com/ KOEWEIDENPOSTMA]
 
-Domestic
+==Domestic==
 * [http://www.zero-lab.co.kr/ 제로랩]
 * [http://we-practice.com/ Practice]
 
@@ -102,7 +102,7 @@ Domestic
 
 
 
-=전시=
+=Exhibitions=
 
 '''2015'''  
 * 오늘의 독립출판 <ref name="1">  
@@ -121,5 +121,5 @@ Domestic
 =Experiences=
 * 홍익미술전
 
-=Client Job=
+=Works=
 * 
