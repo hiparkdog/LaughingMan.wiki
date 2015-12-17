@@ -43,14 +43,14 @@ Domestic
 * [http://www.zero-lab.co.kr/ 제로랩]
 * [http://we-practice.com/ Practice]
 * [http://earstone.com/indexhibit/ 석재원]
-* [http://www.sulki-min.com/ 최성민] [http://twitter.com/minch71 link2] [http://minister.egloos.com/ link3]
-* [http://www.specterpress.com/ 최슬기] [http://sulkiedam.egloos.com/ link2]
+* [http://www.sulki-min.com/ 최성민::[http://twitter.com/minch71 link2]::[http://minister.egloos.com/ link3]
+* [http://www.specterpress.com/ 최슬기]::[http://sulkiedam.egloos.com/ link2]
 * [http://www.ssahn.com/ 안상수]
 * [http://youngzeen.com/ 김영진]   
-* [http://www.ynkim.com/ 김영나] [http://ynkim.egloos.com/ link2]
-* [http://www.iamjae.com/ 성재혁]  [http://iamjae.egloos.com/ link2]
+* [http://www.ynkim.com/ 김영나]   [http://ynkim.egloos.com/ link2]
+* [http://www.iamjae.com/ 성재혁]   [http://iamjae.egloos.com/ link2]
 * [http://blog.naver.com/ecri11/ 박해천]
-* [http://www.hyjoe.net/ 조현열] [http://www.ydhaus.com/ link2]
+* [http://www.hyjoe.net/ 조현열]   [http://www.ydhaus.com/ link2]
 * [http://theredhorse.com/ 최병일]
 * [http://www.min-oh.net/ 오경민]
 * [http://www.designmadang.com/ 차승진]
@@ -72,12 +72,6 @@ Domestic
 * [[목조형가구학과 졸업전시회]]  
 *
 
-=Experiences=
-* 홍익미술전
-
-=Client Job=
-* 
-
 '''2014'''  
 
 '''2013'''  
@@ -85,3 +79,9 @@ Domestic
 '''2012'''  
 
 '''2011'''  
+
+=Experiences=
+* 홍익미술전
+
+=Client Job=
+* 
