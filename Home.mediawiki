@@ -20,9 +20,9 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 * [http://raffinerie.tumblr.com/ RAFFINERIE]
 * [http://www.packagingoftheworld.com/ PACKAGINGWORLD]
 
-=Designers&Studios=
+=Designers=
 
-Abroad
+'''Abroad'''
 * [http://www.droog.com/ Droog]
 * [http://www.lvwp.nl/ LVWP]
 * [https://en.wikipedia.org/wiki/Enzo_Mari Enzo Mari]
@@ -38,10 +38,8 @@ Abroad
 * [http://spin.co.uk/ Spin]  
 * [http://www.4creative.co.uk/ 4Creative]  
 
-Domestic
+'''Domestic'''
 * [http://www.hjwsg.com/ 한주원]
-* [http://www.zero-lab.co.kr/ 제로랩]
-* [http://we-practice.com/ Practice]
 * [http://earstone.com/indexhibit/ 석재원]
 * [http://www.sulki-min.com/ 최성민] [http://twitter.com/minch71 link2] [http://minister.egloos.com/ link3]
 * [http://www.specterpress.com/ 최슬기] [http://sulkiedam.egloos.com/ link2]
@@ -63,6 +61,46 @@ Domestic
 * [http://www.leejangsub.com/ 이장섭]
 * [http://www.makeface.net/ 김태현]
 * [http://www.haamyounghoon.com/ 함명훈]
+* [http://seojeongmin.tistory.com/category/works 서정민-오디너리피플]
+
+=Studios=
+
+'''Abroad'''
+* [http://www.hyphenpress.co.uk/ HYPHENPRESS]
+* [http://www.burodestruct.net/ Buro de Struct]
+* [http://www.norm.to/ NORM STUDIO]
+* [http://www.studiodumbar.com/main.php Studio Dumbar]
+* [http://www.graphicthoughtfacility.com/ Graphic thought facility]
+* [http://www.cyan.de/ Cyan]
+* [http://www.totalidentity.nl/ Total Identity]
+* [http://www.designworks.co.nz/ DESIGNWORKS] 
+* [http://www.adriaanmellegers.com/ Adriaan Mellegers]
+* [http://www.benditagloria.com/ Bendita Gloria]
+* [http://www.brusatto.be/ Brusatto]
+* [http://www.ctrlc.de/ Ctrl+c]
+* [http://fogelson-lubliner.com/ Fogelson-Lubliner]
+* [http://www.julianbittiner.com/ Julian Bittiner]
+* [http://www.konst-teknik.se/ Konst&Teknik]
+* [http://www.marco-mueller.com/ Marco Mueller]
+* [http://www.officeabc.cc/ Office abc]
+* [http://www.ok-rm.co.uk/ Ok RM]
+* [http://www.pirol.org/ Pirol]
+* [http://www.samdegroot.nl/ samdegroot 삼더 흐로트]
+* [http://www.reizundrisiko.ch/ reizundrisiko(라이트운트리지코)]
+* [http://www.wayshshapeform.info/ Way Shape Form]
+* [http://www.wehavephotoshop.com/ We have photoshop]
+* [http://www.workingformat.com/ Workingformat]
+* [http://almasy.at/ ALMASY]
+* [http://colorlost.com/ COLORLOST]
+* [http://www.koeweidenpostma.com/ KOEWEIDENPOSTMA]
+
+Domestic
+* [http://www.zero-lab.co.kr/ 제로랩]
+* [http://we-practice.com/ Practice]
+
+''many of these collected by do eui lee, s/o project''
+
+
 
 =전시=
 
