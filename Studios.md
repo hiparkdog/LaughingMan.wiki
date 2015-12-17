@@ -2,7 +2,7 @@
 
 #Abroad
 * [HYPHENPRESS](http://www.hyphenpress.co.uk/)
-* [BurodeStruct](http://www.burodestruct.net/)
+* [Burode Struct](http://www.burodestruct.net/)
 * [NORMSTUDIO](http://www.norm.to/)
 * [Studio Dumbar](http://www.studiodumbar.com/main.php)
 * [Graphic thought facility](http://www.graphicthoughtfacility.com/)
@@ -22,7 +22,7 @@
 * [Pirol](http://www.pirol.org/)
 * [samdegroot 삼더흐로트](http://www.samdegroot.nl/)
 * [reizundrisiko 라이트운트리지코](http://www.reizundrisiko.ch/)
-* [WayShapeForm](http://www.wayshshapeform.info/)
+* [Way Shape Form](http://www.wayshshapeform.info/)
 * [We have photoshop](http://www.wehavephotoshop.com/)
 * [Workingformat](http://www.workingformat.com/)
 * [ALMASY](http://almasy.at/)
