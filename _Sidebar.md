@@ -3,7 +3,8 @@
 * Abroad
 * Domestic
 
-[Exhibtions](./Exhibitions)  * Abroad
+[Exhibtions](./Exhibitions)  
+* Abroad
 * Domestic
 
 [Experiences](./Experiences)
