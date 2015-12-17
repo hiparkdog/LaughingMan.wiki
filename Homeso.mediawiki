@@ -6,26 +6,26 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 
 이 위키는 [https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%9C%84%ED%82%A4_%EB%AC%B8%EB%B2%95  Mediawiki 문법]으로 작성합니다.
 
-=Designers=
+=Designers&Studios=
 
 Abroad
-* [http://www.droog.com/ droog]
-* LVWP <small>''NLD''</small>
-* Enzo Mari <small>''ITA''</small>
+* [http://www.droog.com/ Droog]
+* [http://www.lvwp.nl/ LVWP]
+* [https://en.wikipedia.org/wiki/Enzo_Mari Enzo Mari]
 ** Opensource Chair design
-* [[A practice for Everydaylife]]    
-* [[David Smith]]  
-* [[Bibliotheque]]  
-* [[Build]]  
-* [[Coast]]  
-* [[Doyle Partners]]  
-* [[Ede]]  
-* [[Martin Bantjes]]  
-* [[Practice]]  
-* [[Pentagram]]  
-* [[Spin]]  
-* [[4Creative]]  
+* [http://www.apracticeforeverydaylife.com A practice for Everydaylife]      
+* [http://www.bibliothequedesign.com/ Bibliotheque]  
+* [http://wearebuild.com/ Build] 
+* [http://www.coast-agency.com/en/work/ Coast]  
+* [http://www.doylepartners.com/ Doyle Partners]  
+* [http://bantjes.com/work/category/portfolio/ Martin Bantjes]  
+* [http://www.designpractice.co/ Design Practice]
+* [http://www.pentagram.com/ Pentagram]  
+* [http://spin.co.uk/ Spin]  
+* [http://www.4creative.co.uk/ 4Creative]  
 
 Domestic
-* [[한주원]]
-* [[제로랩]]
+* [http://www.hjwsg.com/ 한주원]
+* [http://www.zero-lab.co.kr/ 제로랩]
+* [http://we-practice.com/ Practice]
+* [http://earstone.com/indexhibit/ 석재원]
