@@ -6,6 +6,20 @@ Welcome to [http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/ 
 
 이 위키는 [https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%9C%84%ED%82%A4_%EB%AC%B8%EB%B2%95  Mediawiki 문법]으로 작성합니다.
 
+=Webpages=
+
+* [http://www.ffffound.com FFFFOUND]
+* [http://www.manystuff.org/ MANYSTUFF]
+* [http://www.typojungle.net/ TYPOJUNGLE]
+* [http://www.behance.net/ BEHANCE]
+* [http://www.blanka.co.uk/ BLANKA]
+* [http://www.typographicposters.com/ TYPOPOSTER]
+* [http://www.slanted.de/ SLANTED]
+* [http://www.r-mag.org/ HEY HEY]
+* [http://www.clikclk.fr/ CLIK CLIK]
+* [http://raffinerie.tumblr.com/ RAFFINERIE]
+* [http://www.packagingoftheworld.com/ PACKAGINGWORLD]
+
 =Designers&Studios=
 
 Abroad
@@ -29,12 +43,40 @@ Domestic
 * [http://www.zero-lab.co.kr/ 제로랩]
 * [http://we-practice.com/ Practice]
 * [http://earstone.com/indexhibit/ 석재원]
+* [http://www.sulki-min.com/ 최성민] [http://twitter.com/minch71 link2] [http://minister.egloos.com/ link3]
+* [http://www.specterpress.com/ 최슬기] [http://sulkiedam.egloos.com/ link2]
+* [http://www.ssahn.com/ 안상수]
+* [http://youngzeen.com/ 김영진]   
+* [http://www.ynkim.com/ 김영나] [http://ynkim.egloos.com/ link2]
+* [http://www.iamjae.com/ 성재혁]  [http://iamjae.egloos.com/ link2]
+* [http://blog.naver.com/ecri11/ 박해천]
+* [http://www.hyjoe.net/ 조현열] [http://www.ydhaus.com/ link2]
+* [http://theredhorse.com/ 최병일]
+* [http://www.min-oh.net/ 오경민]
+* [http://www.designmadang.com/ 차승진]
+* [http://blog.naver.com/shindesign77 신명섭] [http://www.plus-ex.com/ link2]
+* [http://blog.naver.com/pamina7776 유지원]
+* [http://www.splash9.com/ 김희봉]
+* [http://earstone.com/indexhibit/ 석재원]    [http://www.earstone.com/blog/ link2]
+* [http://namook.egloos.com/ 김나무]
+* [http://www.studio-xxx.com/ 이지윤]
+* [http://www.leejangsub.com/ 이장섭]
+* [http://www.makeface.net/ 김태현]
+* [http://www.haamyounghoon.com/ 함명훈]
 
 =전시=
 
 '''2015'''  
 * 오늘의 독립출판 <ref name="1">  
-* [[홍익대학교 시각디자인과 졸업전시회]] [http://www.hongiksidi.com/ Link]  
+* [[시각디자인과 졸업전시회]] [http://www.hongiksidi.com/ Link]
+* [[목조형가구학과 졸업전시회]]  
+*
+
+=Experiences=
+* 홍익미술전
+
+=Client Job=
+* 
 
 '''2014'''  
 
