@@ -4,9 +4,8 @@
 ##Participated
 
 **2015**  
-* [시각디자인과 졸업전시회][시디과]  
-[시디과]:http://www.hongiksidi.com/
-* [목조형가구학과 졸업전시회]  
+* 시각디자인과 졸업전시회 [link](http://www.hongiksidi.com/)  
+* 목조형가구학과 졸업전시회  
 * 
 
 **2014**
