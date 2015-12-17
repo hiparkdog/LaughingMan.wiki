@@ -1,6 +1,6 @@
 
 ![the Laughing Man](http://s1.tsuki-board.net/pics/encyclopedia/16001.jpg?t=1298665876/)  
-Welcome to the Laughing Man wiki!  
+Welcome to the Steamed Bun wiki!  
 
 [Designers](./Designers)
 
