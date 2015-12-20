@@ -11,6 +11,8 @@ Welcome to the Steamed Bun wiki!
 
 [Studios](./Studios)
 
+[Stores](./Store)
+
 [Works](./Works)
 
 [Webpages](./webpages)
