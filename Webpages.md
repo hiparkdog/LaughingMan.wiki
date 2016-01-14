@@ -10,7 +10,8 @@
 - [Typo Poster](http://www.typographicposters.com/)  
 
 ##Product
-- [FiftyFifty Store](http://store.fiftyfifty.kr/)
+- [FiftyFifty Store](http://store.fiftyfifty.kr/)  
+
 ##Magazine
 - [032c](http://032c.com/)
  
