@@ -19,6 +19,8 @@
 [Stefan Sagmeister](http://www.sagmeisterwalsh.com/)
 [Philippe Starck](http://www.starck.com/)
 
+[Aleksandr Rodchenko]
+
 ##Domestic
 [한주원](http://www.hjwsg.com/)  
 [석재원](http://earstone.com/indexhibit/)  
