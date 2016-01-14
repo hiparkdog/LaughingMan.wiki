@@ -1,5 +1,6 @@
 #Graphic
 #Product
+#Magazine
 
 - [FFFFOUND](http://www.ffffound.com)  
 - [MANYSTUFF](http://www.manystuff.org/)  
