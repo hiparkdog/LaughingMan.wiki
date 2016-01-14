@@ -19,7 +19,7 @@
 [Stefan Sagmeister](http://www.sagmeisterwalsh.com/)  
 [Philippe Starck](http://www.starck.com/)  
 [MIKE MEIRÉ](http://www.meireundmeire.com/mike-meire/)
-
+[Ichinose Yuta](http://ichinoseyuta.tumblr.com/)  
 Aleksandr Rodchenko
 El Lissitzky
 
