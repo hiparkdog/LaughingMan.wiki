@@ -4,13 +4,13 @@
     > Abroad  
     > Domestic  
 
+[Studios](./Studios)  
+    > Abroad    
+    > Domestic  
+
 [Exhibtions](./Exhibitions)    
 
 [Experiences](./Experiences)  
-
-[Studios](./Studios)  
-    > Abroad    
-    > Domestic
 
 [Stores](./Stores)
 
