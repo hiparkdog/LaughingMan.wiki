@@ -16,8 +16,8 @@
 [Pentagram](http://www.pentagram.com/)  
 [Spin](http://spin.co.uk/)  
 [4Creative](http://www.4creative.co.uk/)  
-[Stefan Sagmeister](http://www.sagmeisterwalsh.com/)
-[Philippe Starck](http://www.starck.com/)
+[Stefan Sagmeister](http://www.sagmeisterwalsh.com/)  
+[Philippe Starck](http://www.starck.com/)  
 
 [Aleksandr Rodchenko]()
 
