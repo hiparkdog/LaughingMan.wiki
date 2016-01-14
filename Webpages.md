@@ -1,18 +1,24 @@
-#Graphic
-#Product
-#Magazine
-
+#Reference
 - [FFFFOUND](http://www.ffffound.com)  
 - [MANYSTUFF](http://www.manystuff.org/)  
-- [bench.li](http://bench.li/)
-- [Gurafiku](http://gurafiku.tumblr.com/)
+- [Behance](http://www.behance.net/) 
+
+##Graphic
+- [Gurafiku](http://gurafiku.tumblr.com/)  
+- [bench.li](http://bench.li/)  
 - [Typojungle](http://www.typojungle.net/)  
-- [Behance](http://www.behance.net/)  
-- [BLANKA](http://www.blanka.co.uk/)  
 - [Typo Poster](http://www.typographicposters.com/)  
+
+##Product
+- [FiftyFifty Store](http://store.fiftyfifty.kr/)
+##Magazine
+- [032c](http://032c.com/)
+ 
+- [BLANKA](http://www.blanka.co.uk/)  
+
 - [Slanted](http://www.slanted.de/)  
 - [Hey Hey](http://www.r-mag.org/)  
 - [Clik Clik](http://www.clikclk.fr/)  
 - [Raffinerie](http://raffinerie.tumblr.com/)  
 - [Packiging World](http://www.packagingoftheworld.com/)  
-- [FiftyFifty Store](http://store.fiftyfifty.kr/)
+
