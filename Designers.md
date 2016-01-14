@@ -18,6 +18,7 @@
 [4Creative](http://www.4creative.co.uk/)  
 [Stefan Sagmeister](http://www.sagmeisterwalsh.com/)  
 [Philippe Starck](http://www.starck.com/)  
+[MIKE MEIRÉ](http://www.meireundmeire.com/mike-meire/)
 
 Aleksandr Rodchenko
 El Lissitzky
