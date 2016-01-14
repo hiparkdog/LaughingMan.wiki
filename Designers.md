@@ -19,7 +19,8 @@
 [Stefan Sagmeister](http://www.sagmeisterwalsh.com/)  
 [Philippe Starck](http://www.starck.com/)  
 
-[Aleksandr Rodchenko]()
+Aleksandr Rodchenko
+El Lissitzky
 
 ##Domestic
 [한주원](http://www.hjwsg.com/)  
