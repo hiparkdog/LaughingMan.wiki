@@ -16,6 +16,7 @@
 [Pentagram](http://www.pentagram.com/)  
 [Spin](http://spin.co.uk/)  
 [4Creative](http://www.4creative.co.uk/)  
+[Stefan Sagmeister](http://www.sagmeisterwalsh.com/)
 
 ##Domestic
 [한주원](http://www.hjwsg.com/)  
