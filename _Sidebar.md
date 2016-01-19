@@ -1,3 +1,5 @@
+[Pinned](./Pinned)
+
 [Artists](./Artists)
 
 [Designers](./Designers)  
