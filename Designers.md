@@ -18,10 +18,10 @@
 [4Creative](http://www.4creative.co.uk/)  
 [Stefan Sagmeister](http://www.sagmeisterwalsh.com/)  
 [Philippe Starck](http://www.starck.com/)  
-[MIKE MEIRÉ](http://www.meireundmeire.com/mike-meire/)
+[MIKE MEIRÉ](http://www.meireundmeire.com/mike-meire/)  
 [Ichinose Yuta](http://ichinoseyuta.tumblr.com/)  
-Aleksandr Rodchenko
-El Lissitzky
+Aleksandr Rodchenko  
+El Lissitzky  
 
 ##Domestic
 [한주원](http://www.hjwsg.com/)  
